@@ -1,0 +1,32 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Task3.ChatServer.MainWindow"
+        Title="Задание 3 — Чат-сервер"
+        Width="880" Height="640" MinWidth="700" MinHeight="480"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="16" RowDefinitions="Auto,*,Auto,Auto" RowSpacing="12">
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,*" ColumnSpacing="8">
+            <TextBlock Text="Порт:" VerticalAlignment="Center" />
+            <TextBox x:Name="PortBox" Grid.Column="1" Width="90" Text="20002" />
+            <Button x:Name="StartButton" Grid.Column="2" Content="Запустить" Click="OnStartClick" />
+            <Button x:Name="StopButton" Grid.Column="3" Content="Остановить" IsEnabled="False" Click="OnStopClick" />
+            <TextBlock Grid.Column="4" Text="Режим:" VerticalAlignment="Center" Margin="8,0,0,0" />
+            <ComboBox x:Name="ModeBox" Grid.Column="5" SelectedIndex="0">
+                <ComboBoxItem Content="Человек" />
+                <ComboBoxItem Content="Компьютер" />
+            </ComboBox>
+            <TextBlock x:Name="StatusText" Grid.Column="6" Text="Сервер не запущен"
+                       HorizontalAlignment="Right" VerticalAlignment="Center" Opacity="0.75" />
+        </Grid>
+
+        <ListBox x:Name="LogList" Grid.Row="1"
+                 FontFamily="Menlo,Consolas,Courier New"
+                 ScrollViewer.HorizontalScrollBarVisibility="Auto" />
+
+        <Grid Grid.Row="2" ColumnDefinitions="*,Auto,Auto" ColumnSpacing="8">
+            <TextBox x:Name="MessageBox" PlaceholderText="Сообщение клиенту" KeyDown="OnInputKeyDown" />
+            <Button x:Name="SendButton" Grid.Column="1" Content="Отправить" IsEnabled="False" Click="OnSendClick" />
+            <Button x:Name="ByeButton" Grid.Column="2" Content="Попрощаться (Bye)" IsEnabled="False" Click="OnByeClick" />
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,22 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Task2.TimeServer.MainWindow"
+        Title="Задание 2 — Сервер времени и даты"
+        Width="820" Height="580" MinWidth="640" MinHeight="420"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="16" RowDefinitions="Auto,*,Auto" RowSpacing="12">
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,Auto,Auto,Auto,*" ColumnSpacing="8">
+            <TextBlock Text="Порт:" VerticalAlignment="Center" />
+            <TextBox x:Name="PortBox" Grid.Column="1" Width="100" Text="20001" />
+            <Button x:Name="StartButton" Grid.Column="2" Content="Запустить" Click="OnStartClick" />
+            <Button x:Name="StopButton" Grid.Column="3" Content="Остановить" IsEnabled="False" Click="OnStopClick" />
+            <TextBlock x:Name="StatusText" Grid.Column="4" Text="Сервер не запущен"
+                       HorizontalAlignment="Right" VerticalAlignment="Center" Opacity="0.75" />
+        </Grid>
+
+        <ListBox x:Name="LogList" Grid.Row="1"
+                 FontFamily="Menlo,Consolas,Courier New"
+                 ScrollViewer.HorizontalScrollBarVisibility="Auto" />
+
+    </Grid>
+</Window>

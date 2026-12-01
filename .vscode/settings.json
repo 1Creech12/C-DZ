@@ -81,5 +81,6 @@
         "typeindex": "cpp"
     },
     "C_Cpp.errorSquiggles": "disabled",
-    "cmake.sourceDirectory": "/Users/creech12/projects/C-DZ/Qt/prnod"
+    "cmake.sourceDirectory": "/Users/creech12/projects/C-DZ/Qt/prnod",
+    "dotnet.defaultSolution": "network/csharp/NetworkTasks.sln"
 }
