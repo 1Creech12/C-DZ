@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "qk1t3nNlFUA=",
+  "dgSpecHash": "xX4/bfIKfPY=",
   "success": true,
   "projectFilePath": "/Users/creech12/Documents/projects/C-DZ/WPF/040626/040626.csproj",
   "expectedPackageFiles": [
@@ -34,7 +34,10 @@
     "/Users/creech12/.nuget/packages/skiasharp.nativeassets.macos/3.119.4/skiasharp.nativeassets.macos.3.119.4.nupkg.sha512",
     "/Users/creech12/.nuget/packages/skiasharp.nativeassets.webassembly/3.119.4/skiasharp.nativeassets.webassembly.3.119.4.nupkg.sha512",
     "/Users/creech12/.nuget/packages/skiasharp.nativeassets.win32/3.119.4/skiasharp.nativeassets.win32.3.119.4.nupkg.sha512",
-    "/Users/creech12/.nuget/packages/tmds.dbus.protocol/0.92.0/tmds.dbus.protocol.0.92.0.nupkg.sha512"
+    "/Users/creech12/.nuget/packages/tmds.dbus.protocol/0.92.0/tmds.dbus.protocol.0.92.0.nupkg.sha512",
+    "/Users/creech12/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/creech12/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/creech12/.nuget/packages/microsoft.netcore.app.host.osx-x64/10.0.15/microsoft.netcore.app.host.osx-x64.10.0.15.nupkg.sha512"
   ],
   "logs": []
 }

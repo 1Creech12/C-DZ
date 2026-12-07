@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "TLQH4GAw9S4=",
+  "dgSpecHash": "PyRnbZbXNR0=",
   "success": true,
   "projectFilePath": "/Users/creech12/Documents/projects/C-DZ/ADO.NET/Number_One/ADO/ADO/ADO.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/creech12/.nuget/packages/microsoft.netcore.app.ref/10.0.15/microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/creech12/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.15/microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "/Users/creech12/.nuget/packages/microsoft.netcore.app.host.osx-x64/10.0.15/microsoft.netcore.app.host.osx-x64.10.0.15.nupkg.sha512"
+  ],
   "logs": []
 }
